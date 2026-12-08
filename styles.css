@@ -938,3 +938,114 @@ summary:focus-visible {
     scroll-behavior: auto !important;
   }
 }
+
+/* ==============================
+   Dark Mode
+   ============================== */
+
+@media (prefers-color-scheme: dark) {
+
+  :root {
+    color-scheme: dark;
+
+    /* Color Palette */
+    --color-brand: #591E0F;
+    --color-background: #181514;
+    --color-surface: #302522;
+    --color-text: #F0F0F0;
+    --color-text-light: #FFFFFF;
+    --color-accent: #E8B98A;
+    --color-border: #8A7667;
+    --color-link: #E8B98A;
+
+    /* Buttons */
+    --color-button-bg: #E8B98A;
+    --color-button-text: #211917;
+
+    /* Cards */
+    --card-text: #F0F0F0;
+    --card-bg: #302522;
+    --card-hover-bg: #514642;
+    --card-accent: #E8B98A;
+    --card-border: #8A7667;
+
+    /* Hero */
+    --color-hero-bg: #956456;
+    --color-hero-text: #FFFFFF;
+
+    /* Social Media */
+    --social-bg: #000000;
+    --social-text: #FFFFFF;
+    --social-border: #8A7667;
+  }
+
+  /* Search Bar */
+
+  .search-bar input {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    border-color: var(--color-border);
+  }
+
+  .search-bar input::placeholder {
+    color: var(--color-text);
+  }
+
+  .search-bar input:hover,
+  .search-bar input:focus-visible {
+    border-color: var(--color-accent);
+  }
+
+  /* Search and Sign-in Buttons */
+
+  .search-button,
+  .log-in-button {
+    background-color: var(--color-button-bg);
+    color: var(--color-button-text);
+    border-color: var(--color-button-bg);
+  }
+
+  .search-button:hover,
+  .search-button:focus-visible,
+  .log-in-button:hover,
+  .log-in-button:focus-visible {
+    background-color: var(--color-surface);
+    color: var(--color-accent);
+  }
+
+  /* Featured Card */
+
+  .card-container.featured {
+    --card-bg: #591E0F;
+    --card-hover-bg: #70472F;
+    --card-border: #8A7667;
+    --card-text: #FFFFFF;
+    --card-accent: #E8B98A;
+  }
+
+  /* Meeting Room */
+
+  .meeting-room {
+    background-color: var(--color-surface);
+    color: var(--color-text);
+  }
+
+  .booking {
+    background-color: var(--color-button-bg);
+    color: var(--color-button-text);
+    border-color: var(--color-button-bg);
+  }
+
+  .booking:hover,
+  .booking:focus-visible {
+    background-color: var(--color-background);
+    color: var(--color-accent);
+  }
+
+  /* Social Media Icons */
+
+  .social-nav img {
+    filter: brightness(0) invert(1);
+  }
+
+}
