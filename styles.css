@@ -180,9 +180,11 @@ img {
   color: #fff;
   padding: 0.75rem 1rem;
   text-decoration: none;
+  transform: translateY(-200%);
 }
 
-.skip-link:focus-visible {
+.skip-link:focus {
+  transform: translateY(0);
   outline: 3px solid #ffffff;
   outline-offset: 3px;
 }
