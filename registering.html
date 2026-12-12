@@ -3,63 +3,43 @@
 
 <head>
   <meta charset="UTF-8">
-  <link rel="stylesheet" href="./styles.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Registering page</title>
-  <style>
-    body {
-      font-family: Inter, Arial, sans-serif;
-      color: #3d3737;
-      background: #ffffff;
-    }
 
-    .tagline {
-      color: #4e4e4e;
-    }
+  <title>Library Card Registration | Maplebrook Public Library</title>
 
-    a:focus-visible {
-      outline: 3px solid #0b319a;
-      outline-offset: 3px;
-    }
+  <meta name="description"
+    content="Learn how to register for a Maplebrook Public Library card, become a library member, and find our opening hours.">
 
-    .skip-link {
-      position: absolute;
-      top: -100px;
-      left: 0;
-      z-index: 100;
-      background: #ffffff;
-      padding: 8px 16px;
-    }
+  <link rel="stylesheet" href="./styles.css">
 
-    .skip-link:focus {
-      top: 0;
-    }
-  </style>
+  <link rel="canonical" href="https://kimia-sm.github.io/Week-11/registering.html">
+
+  <link rel="icon" type="image/png" href="images/LOGO.png">
+
 </head>
 
 <body>
   <a href="#main" class="skip-link">Skip to main content</a>
 
   <!-- Header -->
-  <header>
-    <img src="Images/LOGO.png" alt="Maplebrook Public Library Logo">
+  <header class="site-header">
+
+    <a href="index.html">
+      <img src="images/LOGO.png" alt="Maplebrook Public Library home">
+    </a>
 
     <!-- Main Navigation -->
-    <nav aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="Registering.html">Registering</a>
-      <a href="News.html">News</a>
-      <a href="Researches.html">Research</a>
-      <a href="Blog.html">Blog</a>
-      <a href="Events.html">Events</a>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="registering.html" class="active" aria-current="page">Registering</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="researches.html">Research</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="events.html">Events</a></li>
+      </ul>
     </nav>
-    <search>
-      <form method="get" action="search_results.html">
-        <input type="text" name="query" placeholder="Search...">
-        <button type="submit">Search</button>
-      </form>
-    </search>
-    <hr>
+
   </header>
 
   <!-- Main Content -->
@@ -145,16 +125,47 @@
     </section>
   </main>
   <hr>
-  <!-- main footer -->
-  <footer aria-label="Footer">
-    <h3>Maplebrook Library</h3>
-    <a href="About-us.html">About us</a>
-    <a href="Contact-us.html">Contact us</a>
-    <a href="FAQ.html">FAQs</a>
-    <a href="Events.html">Meeting Rooms</a>
-    <a href="Registering.html">Opening Hours</a>
-    <p>Copy Rights/2026</p>
+  <!-- Main Footer -->
+  <footer class="site-footer">
+
+    <div class="footer-brand">
+
+      <img src="images/Logo-Footer.png" alt="Maplebrook Public Library" width="200" height="50">
+
+    </div>
+
+    <div class="footer-legal">
+
+      <p>Maplebrook Public Library</p>
+
+      <p>
+        Email:
+        <a href="mailto:info@maplebrooklibrary.ca">
+          info@maplebrooklibrary.ca
+        </a>
+      </p>
+
+    </div>
+
+    <!-- Footer Navigation -->
+    <nav aria-label="Footer">
+
+      <h2>Quick Links</h2>
+
+      <ul>
+        <li><a href="about-us.html">About us</a></li>
+        <li><a href="contact-us.html">Contact us</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="events.html#meeting-room">Meeting Rooms</a></li>
+        <li><a href="faq.html#opening-hours">Opening Hours</a></li>
+      </ul>
+
+    </nav>
+
+    <p>2026 Maplebrook Public Library.</p>
+
   </footer>
+
 </body>
 
 </html>
