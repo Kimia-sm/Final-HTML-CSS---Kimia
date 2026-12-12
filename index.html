@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light mode and dark mode">
+<html lang="en">
 
 <head>
   <!-- Document Metadata and SEO -->
@@ -38,28 +38,48 @@
 
   <!-- Header -->
   <header class="site-header">
-    <img src="images/LOGO.png" alt="Maplebrook Public Library Logo">
+
+  <a href="index.html">
+    <img src="images/LOGO.png" class="logo" width="200" height="50"
+      alt="Maplebrook Public Library home">
+  </a>
 
     <!-- Main Navigation -->
 
     <nav class="main-nav" aria-label="Main">
-      <ul>
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="registering.html">Registering</a></li>
-        <li><a href="news.html">News</a></li>
-        <li><a href="researches.html">Research</a></li>
-        <li><a href="blog.html">Blog</a></li>
-        <li><a href="events.html">Events</a></li>
-      </ul>
-    </nav>
+    <ul>
+      <li>
+        <a href="index.html" class="active"
+          aria-current="page">Home</a>
+      </li>
+      <li><a href="registering.html">Registering</a></li>
+      <li><a href="news.html">News</a></li>
+      <li><a href="researches.html">Research</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="events.html">Events</a></li>
+    </ul>
+  </nav>
   </header>
 
   <!-- Search and Sign-in -->
   <div class="search-container">
     <search class="search-bar">
-      <input type="text" placeholder="Search...">
-      <button type="submit" class="search-button">Search</button>
-    </search>
+
+  <label for="site-search" class="visually-hidden">
+    Search the library website
+  </label>
+
+  <input
+    type="search"
+    id="site-search"
+    name="q"
+    placeholder="Search...">
+
+  <button type="button" class="search-button">
+    Search
+  </button>
+
+</search>
     <button class="log-in-button" onclick="window.location.href='Login.html'">Sign in</button>
     <hr>
   </div>
