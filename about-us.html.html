@@ -3,85 +3,167 @@
 
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="./styles.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About us page</title>
-    <style>
-        body {
-            font-family: Inter, Arial, sans-serif;
-            color: #3d3737;
-            background: #ffffff;
-        }
 
-        .tagline {
-            color: #4e4e4e;
-        }
+    <title>About Us | Maplebrook Public Library</title>
 
-        a:focus-visible {
-            outline: 3px solid #0b319a;
-            outline-offset: 3px;
-        }
+    <meta name="description"
+        content="Learn about Maplebrook Public Library, our mission, history, values, and commitment to supporting lifelong learning and community connection.">
 
-        .skip-link {
-            position: absolute;
-            top: -100px;
-            left: 0;
-            z-index: 100;
-            background: #ffffff;
-            padding: 8px 16px;
-        }
+    <link rel="stylesheet" href="./styles.css">
 
-        .skip-link:focus {
-            top: 0;
-        }
-    </style>
+    <link rel="canonical" href="https://kimia-sm.github.io/Week-11/about-us.html">
+
+    <link rel="icon" type="image/png" href="images/LOGO.png">
+
 </head>
 
 <body>
+
+    <a href="#main" class="skip-link">
+        Skip to main content
+    </a>
     <!-- Header -->
-    <header>
-        <img src="Images/LOGO.png" alt="Maplebrook Public Library Logo">
+    <header class="site-header">
+
+        <a href="index.html">
+            <img src="images/logo.png" alt="Maplebrook Public Library home">
+        </a>
 
         <!-- Main Navigation -->
-        <nav aria-label="Main">
-            <a href="index.html">Home</a>
-            <a href="Registering.html">Registering</a>
-            <a href="News.html">News</a>
-            <a href="Researches.html">Research</a>
-            <a href="Blog.html">Blog</a>
-            <a href="Events.html">Events</a>
+        <nav class="main-nav" aria-label="Main">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="registering.html">Registering</a></li>
+                <li><a href="news.html">News</a></li>
+                <li><a href="researches.html">Research</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="events.html">Events</a></li>
+            </ul>
         </nav>
-        <search>
-            <form method="get" action="search_results.html">
-                <input type="text" name="query" placeholder="Search...">
-                <button type="submit">Search</button>
-            </form>
-        </search>
-        <hr>
+
     </header>
 
     <h1>About Maplebrook Public Library</h1>
-    <section>
+    <section class="mission-section">
+
         <h2>Our Mission</h2>
-        <p>The Maplebrook Public Library is dedicated to providing access to information, fostering a love of reading,
-            and supporting lifelong learning for our community.</p>
+
+        <p>
+            Maplebrook Public Library is dedicated to providing
+            access to information, fostering a love of reading,
+            and supporting lifelong learning in our community.
+        </p>
+
+        <p>
+            We aim to create an inclusive and welcoming environment
+            where people of all ages can discover new ideas,
+            develop their skills, and connect with others.
+        </p>
+
+    </section>
+
+    <section class="history-section">
 
         <h2>Our History</h2>
-        <p>The Maplebrook Public Library was established in 1950 and has been serving the----------
 
-        <h2>our target</h2>
-        <p></p>
-        <hr>
-        <!-- main footer -->
-        <footer aria-label="Footer">
-            <h3>Maplebrook Library</h3>
-            <a href="About-us.html">About us</a>
-            <a href="Contact-us.html">Contact us</a>
-            <a href="FAQ.html">FAQs</a>
-            <a href="Events.html">Meeting Rooms</a>
-            <a href="Registering.html">Opening Hours</a>
-            <p>Copy Rights/2026</p>
-        </footer>
-</body>
+        <p>
+            Established in 1950, Maplebrook Public Library has
+            grown into a welcoming community space that supports
+            reading, education, and lifelong learning.
+        </p>
+
+        <p>
+            Over the years, the library has expanded its services
+            to include digital resources, educational programs,
+            community events, and spaces for collaboration.
+        </p>
+
+    </section>
+
+    <section class="goals-section">
+
+        <h2>Our Goals</h2>
+
+        <ul>
+            <li>Provide accessible resources for people of all ages.</li>
+
+            <li>Encourage reading and lifelong learning.</li>
+
+            <li>Support digital literacy and research.</li>
+
+            <li>Create an inclusive and welcoming community space.</li>
+
+            <li>Offer educational programs and community events.</li>
+        </ul>
+
+    </section>
+
+    <section class="join-section">
+
+        <h2>Become a Member</h2>
+
+        <p>
+            Discover everything Maplebrook Public Library has
+            to offer. Join our community and enjoy access to
+            books, digital resources, and learning opportunities.
+        </p>
+
+        <a class="register-link" href="registering.html">
+            Get a library card
+        </a>
+
+    </section>
+    </body>
+    <hr>
+    <!-- Main Footer -->
+    <footer class="site-footer">
+
+        <div class="footer-brand">
+
+            <img src="images/logo-footer.png" alt="Maplebrook Public Library" width="200" height="50">
+
+        </div>
+
+        <div class="footer-legal">
+
+            <p>Maplebrook Public Library</p>
+
+            <p>
+                Email:
+                <a href="mailto:info@maplebrooklibrary.ca">
+                    info@maplebrooklibrary.ca
+                </a>
+            </p>
+
+        </div>
+
+        <!-- Footer Navigation -->
+        <nav aria-label="Footer">
+
+            <h2>Quick Links</h2>
+
+            <ul>
+                <li>
+                    <a href="about-us.html" aria-current="page">
+                        About us
+                    </a>
+                </li>
+
+                <li><a href="contact-us.html">Contact us</a></li>
+
+                <li><a href="faq.html">FAQs</a></li>
+
+                <li><a href="events.html">Meeting Rooms</a></li>
+
+                <li><a href="registering.html">Opening Hours</a></li>
+            </ul>
+
+        </nav>
+
+        <p>2026 Maplebrook Public Library.</p>
+
+    </footer>
+
 
 </html>
